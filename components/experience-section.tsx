@@ -30,7 +30,7 @@ const experiences = [
       "Managed eCommerce maintenance and automation tasks. Executed data cleaning and manipulation projects, including bulk image resizing.",
   },
   {
-    title: "Animated Videos",
+    title: "Video Editor",
     company: "Freelancer.Com",
     location: "Belgrade",
     period: "Feb 2015 - Sep 2016",
